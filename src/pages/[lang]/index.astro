@@ -12,7 +12,7 @@ const { lang } = Astro.params;
 
 const about = await fetchApi({
     endpoint: 'about',
-    query: { 'populate[Sections][populate]': '*' },
+    query: { populate: '*' },
     locale: lang,
     wrappedByKey: 'data',
 });
